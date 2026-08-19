@@ -1,0 +1,58 @@
+{
+  "version": "11.0",
+  "sections": [
+    {
+      "name": "grammar_vocabulary",
+      "items": 30,
+      "adaptive": true
+    },
+    {
+      "name": "reading",
+      "items": 12,
+      "adaptive": true
+    },
+    {
+      "name": "listening",
+      "items": 12,
+      "adaptive": true
+    },
+    {
+      "name": "writing",
+      "tasks": 1
+    },
+    {
+      "name": "speaking",
+      "tasks": 1
+    }
+  ],
+  "decision_bands": [
+    {
+      "max": 19,
+      "suggested_level": "A1"
+    },
+    {
+      "max": 34,
+      "suggested_level": "A2"
+    },
+    {
+      "max": 49,
+      "suggested_level": "B1"
+    },
+    {
+      "max": 64,
+      "suggested_level": "B2"
+    },
+    {
+      "max": 79,
+      "suggested_level": "C1"
+    },
+    {
+      "max": 100,
+      "suggested_level": "C2"
+    }
+  ],
+  "notes": [
+    "O teste de colocação sugere um ponto de entrada, não certifica o nível.",
+    "Produção escrita e oral servem para confirmar ou baixar a sugestão automática."
+  ]
+}

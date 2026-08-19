@@ -1,0 +1,210 @@
+{
+  "Español": {
+    "A1": [
+      {
+        "pt": "há",
+        "target": "hay",
+        "note": "Existência: «hay», não «tiene»."
+      },
+      {
+        "pt": "tenho trabalhado / trabalhei hoje",
+        "target": "he trabajado",
+        "note": "Auxiliar «he», não «hay»."
+      },
+      {
+        "pt": "muito cansado",
+        "target": "muy cansado",
+        "note": "«muy» + adjetivo."
+      },
+      {
+        "pt": "gosto de viajar",
+        "target": "me gusta viajar",
+        "note": "Sem «de» antes do infinitivo."
+      },
+      {
+        "pt": "varanda",
+        "target": "balcón",
+        "note": "Falso amigo/interferência lexical."
+      }
+    ],
+    "A2": [
+      {
+        "pt": "por / para",
+        "target": "por / para",
+        "note": "Causa/meio vs finalidade/destino."
+      },
+      {
+        "pt": "ficar",
+        "target": "quedarse / estar / quedar",
+        "note": "Escolha depende do sentido."
+      },
+      {
+        "pt": "puxar",
+        "target": "tirar de",
+        "note": "«puxar» não se transfere literalmente."
+      },
+      {
+        "pt": "assistir",
+        "target": "asistir a / ver",
+        "note": "Presença vs ver conteúdos."
+      }
+    ],
+    "B1": [
+      {
+        "pt": "pretérito perfeito simples",
+        "target": "pretérito perfecto / indefinido",
+        "note": "Distribuição temporal diferente do PT-PT."
+      },
+      {
+        "pt": "estar a + infinitivo",
+        "target": "estar + gerundio",
+        "note": "Estrutura progressiva."
+      },
+      {
+        "pt": "ter de",
+        "target": "tener que",
+        "note": "Obrigação."
+      }
+    ],
+    "B2": [
+      {
+        "pt": "subjuntivo",
+        "target": "subjuntivo",
+        "note": "Alguns gatilhos coincidem, outros divergem."
+      },
+      {
+        "pt": "apesar de",
+        "target": "a pesar de / aunque",
+        "note": "Escolha depende da estrutura."
+      },
+      {
+        "pt": "eventualmente",
+        "target": "quizá / ocasionalmente",
+        "note": "«eventualmente» em espanhol tem usos diferentes."
+      }
+    ],
+    "C1": [
+      {
+        "pt": "académico",
+        "target": "registro académico",
+        "note": "Evitar calques sintácticos e nominalização excessiva."
+      },
+      {
+        "pt": "realizar",
+        "target": "realizar / llevar a cabo",
+        "note": "Selecionar colocação natural."
+      }
+    ],
+    "C2": [
+      {
+        "pt": "interferência pragmática",
+        "target": "adecuación pragmática",
+        "note": "Ajustar cortesia, distância e intensidade."
+      },
+      {
+        "pt": "cognatos enganadores",
+        "target": "falsos amigos avançados",
+        "note": "Controlar precisão semântica."
+      }
+    ]
+  },
+  "English": {
+    "A1": [
+      {
+        "pt": "tenho 40 anos",
+        "target": "I am 40",
+        "note": "Age uses be, not have."
+      },
+      {
+        "pt": "estou com fome",
+        "target": "I am hungry",
+        "note": "Use be + adjective."
+      },
+      {
+        "pt": "actualmente",
+        "target": "currently",
+        "note": "Actually = na verdade."
+      },
+      {
+        "pt": "assistir TV",
+        "target": "watch TV",
+        "note": "Attend = estar presente."
+      }
+    ],
+    "A2": [
+      {
+        "pt": "fazer uma foto",
+        "target": "take a photo",
+        "note": "Collocation with take."
+      },
+      {
+        "pt": "ficar num hotel",
+        "target": "stay at a hotel",
+        "note": "Stay, not remain."
+      },
+      {
+        "pt": "desde há dois anos",
+        "target": "for two years",
+        "note": "For duration, since starting point."
+      }
+    ],
+    "B1": [
+      {
+        "pt": "present perfect",
+        "target": "present perfect vs past simple",
+        "note": "British English keeps present perfect in recent-current contexts."
+      },
+      {
+        "pt": "preposições",
+        "target": "at/on/in",
+        "note": "Avoid direct transfer from Portuguese."
+      },
+      {
+        "pt": "fazer decisão",
+        "target": "make a decision",
+        "note": "Core collocation."
+      }
+    ],
+    "B2": [
+      {
+        "pt": "eventualmente",
+        "target": "eventually",
+        "note": "Eventually = finalmente, not possivelmente."
+      },
+      {
+        "pt": "pretender",
+        "target": "intend / claim",
+        "note": "Pretend = fingir."
+      },
+      {
+        "pt": "sensible",
+        "target": "sensitive / sensible",
+        "note": "False friend pair."
+      }
+    ],
+    "C1": [
+      {
+        "pt": "academic English",
+        "target": "academic register",
+        "note": "Prefer clear verbs, cautious claims and natural collocations."
+      },
+      {
+        "pt": "discuss about",
+        "target": "discuss",
+        "note": "No preposition after discuss."
+      }
+    ],
+    "C2": [
+      {
+        "pt": "pragmatic transfer",
+        "target": "register and stance",
+        "note": "Control hedging, politeness and rhetorical force."
+      },
+      {
+        "pt": "lexical precision",
+        "target": "near-synonym control",
+        "note": "Choose collocations and nuance precisely."
+      }
+    ]
+  }
+}

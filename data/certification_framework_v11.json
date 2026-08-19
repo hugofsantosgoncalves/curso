@@ -1,0 +1,139 @@
+{
+  "version": "11.0",
+  "disclaimer": "Avaliação interna alinhada com competências do MCER; não substitui certificação oficial DELE, Cambridge, IELTS ou equivalente.",
+  "skills": [
+    "grammar_vocabulary",
+    "reading",
+    "listening",
+    "speaking",
+    "writing",
+    "mediation"
+  ],
+  "level_rules": {
+    "A1": {
+      "overall_pass": 70,
+      "skill_floor": 55,
+      "mandatory": [
+        "listening",
+        "speaking",
+        "writing"
+      ],
+      "midterm_pass": 65
+    },
+    "A2": {
+      "overall_pass": 70,
+      "skill_floor": 58,
+      "mandatory": [
+        "listening",
+        "speaking",
+        "writing"
+      ],
+      "midterm_pass": 66
+    },
+    "B1": {
+      "overall_pass": 72,
+      "skill_floor": 60,
+      "mandatory": [
+        "reading",
+        "listening",
+        "speaking",
+        "writing"
+      ],
+      "midterm_pass": 68
+    },
+    "B2": {
+      "overall_pass": 75,
+      "skill_floor": 65,
+      "mandatory": [
+        "reading",
+        "listening",
+        "speaking",
+        "writing"
+      ],
+      "midterm_pass": 70
+    },
+    "C1": {
+      "overall_pass": 78,
+      "skill_floor": 68,
+      "mandatory": [
+        "reading",
+        "listening",
+        "speaking",
+        "writing",
+        "mediation"
+      ],
+      "midterm_pass": 72
+    },
+    "C2": {
+      "overall_pass": 82,
+      "skill_floor": 72,
+      "mandatory": [
+        "reading",
+        "listening",
+        "speaking",
+        "writing",
+        "mediation"
+      ],
+      "midterm_pass": 75
+    }
+  },
+  "weights": {
+    "A1": {
+      "grammar_vocabulary": 25,
+      "reading": 15,
+      "listening": 20,
+      "speaking": 20,
+      "writing": 20,
+      "mediation": 0
+    },
+    "A2": {
+      "grammar_vocabulary": 20,
+      "reading": 15,
+      "listening": 20,
+      "speaking": 20,
+      "writing": 20,
+      "mediation": 5
+    },
+    "B1": {
+      "grammar_vocabulary": 15,
+      "reading": 15,
+      "listening": 20,
+      "speaking": 20,
+      "writing": 20,
+      "mediation": 10
+    },
+    "B2": {
+      "grammar_vocabulary": 15,
+      "reading": 15,
+      "listening": 20,
+      "speaking": 20,
+      "writing": 20,
+      "mediation": 10
+    },
+    "C1": {
+      "grammar_vocabulary": 10,
+      "reading": 15,
+      "listening": 20,
+      "speaking": 20,
+      "writing": 20,
+      "mediation": 15
+    },
+    "C2": {
+      "grammar_vocabulary": 10,
+      "reading": 15,
+      "listening": 20,
+      "speaking": 20,
+      "writing": 20,
+      "mediation": 15
+    }
+  },
+  "progression_logic": [
+    "Completar unidades não certifica o nível.",
+    "Checkpoints cumulativos validam retenção por módulo.",
+    "Midterm valida metade do programa.",
+    "Final exam cobre o nível inteiro.",
+    "Simulação mede desempenho sem feedback imediato.",
+    "Aprovação exige resultado global e mínimos por competência.",
+    "Speaking e writing não podem ser compensados integralmente por itens objetivos."
+  ]
+}

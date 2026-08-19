@@ -1,0 +1,4929 @@
+{
+  "version": "17.0",
+  "languages": {
+    "Español": {
+      "A1": [
+        {
+          "unit": "Identidad y vida personal — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Identidad y vida personal — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Familia y relaciones — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Familia y relaciones — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Casa y vida doméstica — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Casa y vida doméstica — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Escuela y educación — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Escuela y educación — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Trabajo y profesión — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Trabajo y profesión — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comida y alimentación — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comida y alimentación — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciudad y servicios — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciudad y servicios — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Salud y bienestar — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Salud y bienestar — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Compras y consumo — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Compras y consumo — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Viajes y turismo — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Viajes y turismo — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ocio, cultura y medios — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ocio, cultura y medios — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Tecnología y vida digital — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Tecnología y vida digital — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Amistad y vida social — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Amistad y vida social — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Naturaleza y medio ambiente — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Naturaleza y medio ambiente — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Transporte y movilidad — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Transporte y movilidad — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Dinero y finanzas personales — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Dinero y finanzas personales — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Administración y trámites — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Administración y trámites — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comunicación y lengua — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comunicación y lengua — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Emociones y personalidad — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Emociones y personalidad — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Deporte y actividad física — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Deporte y actividad física — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Actualidad y sociedad — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Actualidad y sociedad — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciencia y conocimiento — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciencia y conocimiento — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Arte y creatividad — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Arte y creatividad — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Problemas, decisiones y negociación — fundamentos",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Problemas, decisiones y negociación — fundamentos». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        }
+      ],
+      "A2": [
+        {
+          "unit": "Identidad y vida personal — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Identidad y vida personal — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Familia y relaciones — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Familia y relaciones — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Casa y vida doméstica — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Casa y vida doméstica — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Escuela y educación — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Escuela y educación — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Trabajo y profesión — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Trabajo y profesión — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comida y alimentación — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comida y alimentación — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciudad y servicios — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciudad y servicios — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Salud y bienestar — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Salud y bienestar — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Compras y consumo — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Compras y consumo — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Viajes y turismo — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Viajes y turismo — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ocio, cultura y medios — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ocio, cultura y medios — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Tecnología y vida digital — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Tecnología y vida digital — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Amistad y vida social — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Amistad y vida social — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Naturaleza y medio ambiente — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Naturaleza y medio ambiente — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Transporte y movilidad — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Transporte y movilidad — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Dinero y finanzas personales — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Dinero y finanzas personales — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Administración y trámites — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Administración y trámites — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comunicación y lengua — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comunicación y lengua — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Emociones y personalidad — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Emociones y personalidad — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Deporte y actividad física — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Deporte y actividad física — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Actualidad y sociedad — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Actualidad y sociedad — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciencia y conocimiento — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciencia y conocimiento — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Arte y creatividad — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Arte y creatividad — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Problemas, decisiones y negociación — vida cotidiana",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Problemas, decisiones y negociación — vida cotidiana». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        }
+      ],
+      "B1": [
+        {
+          "unit": "Identidad y vida personal — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Identidad y vida personal — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Familia y relaciones — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Familia y relaciones — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Casa y vida doméstica — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Casa y vida doméstica — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Escuela y educación — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Escuela y educación — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Trabajo y profesión — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Trabajo y profesión — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comida y alimentación — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comida y alimentación — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciudad y servicios — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciudad y servicios — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Salud y bienestar — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Salud y bienestar — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Compras y consumo — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Compras y consumo — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Viajes y turismo — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Viajes y turismo — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ocio, cultura y medios — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ocio, cultura y medios — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Tecnología y vida digital — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Tecnología y vida digital — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Amistad y vida social — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Amistad y vida social — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Naturaleza y medio ambiente — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Naturaleza y medio ambiente — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Transporte y movilidad — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Transporte y movilidad — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Dinero y finanzas personales — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Dinero y finanzas personales — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Administración y trámites — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Administración y trámites — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comunicación y lengua — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comunicación y lengua — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Emociones y personalidad — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Emociones y personalidad — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Deporte y actividad física — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Deporte y actividad física — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Actualidad y sociedad — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Actualidad y sociedad — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciencia y conocimiento — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciencia y conocimiento — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Arte y creatividad — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Arte y creatividad — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Problemas, decisiones y negociación — experiencias",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Problemas, decisiones y negociación — experiencias». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        }
+      ],
+      "B2": [
+        {
+          "unit": "Identidad y vida personal — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Identidad y vida personal — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Familia y relaciones — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Familia y relaciones — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Casa y vida doméstica — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Casa y vida doméstica — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Escuela y educación — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Escuela y educación — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Trabajo y profesión — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Trabajo y profesión — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comida y alimentación — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comida y alimentación — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciudad y servicios — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciudad y servicios — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Salud y bienestar — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Salud y bienestar — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Compras y consumo — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Compras y consumo — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Viajes y turismo — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Viajes y turismo — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ocio, cultura y medios — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ocio, cultura y medios — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Tecnología y vida digital — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Tecnología y vida digital — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Amistad y vida social — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Amistad y vida social — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Naturaleza y medio ambiente — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Naturaleza y medio ambiente — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Transporte y movilidad — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Transporte y movilidad — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Dinero y finanzas personales — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Dinero y finanzas personales — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Administración y trámites — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Administración y trámites — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comunicación y lengua — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comunicación y lengua — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Emociones y personalidad — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Emociones y personalidad — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Deporte y actividad física — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Deporte y actividad física — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Actualidad y sociedad — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Actualidad y sociedad — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciencia y conocimiento — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciencia y conocimiento — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Arte y creatividad — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Arte y creatividad — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Problemas, decisiones y negociación — sociedad y opinión",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Problemas, decisiones y negociación — sociedad y opinión». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        }
+      ],
+      "C1": [
+        {
+          "unit": "Identidad y vida personal — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Identidad y vida personal — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Familia y relaciones — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Familia y relaciones — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Casa y vida doméstica — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Casa y vida doméstica — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Escuela y educación — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Escuela y educación — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Trabajo y profesión — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Trabajo y profesión — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comida y alimentación — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comida y alimentación — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciudad y servicios — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciudad y servicios — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Salud y bienestar — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Salud y bienestar — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Compras y consumo — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Compras y consumo — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Viajes y turismo — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Viajes y turismo — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ocio, cultura y medios — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ocio, cultura y medios — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Tecnología y vida digital — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Tecnología y vida digital — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Amistad y vida social — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Amistad y vida social — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Naturaleza y medio ambiente — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Naturaleza y medio ambiente — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Transporte y movilidad — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Transporte y movilidad — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Dinero y finanzas personales — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Dinero y finanzas personales — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Administración y trámites — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Administración y trámites — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comunicación y lengua — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comunicación y lengua — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Emociones y personalidad — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Emociones y personalidad — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Deporte y actividad física — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Deporte y actividad física — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Actualidad y sociedad — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Actualidad y sociedad — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciencia y conocimiento — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciencia y conocimiento — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Arte y creatividad — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Arte y creatividad — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Problemas, decisiones y negociación — análisis",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Problemas, decisiones y negociación — análisis». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        }
+      ],
+      "C2": [
+        {
+          "unit": "Identidad y vida personal — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Identidad y vida personal — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Familia y relaciones — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Familia y relaciones — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Casa y vida doméstica — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Casa y vida doméstica — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Escuela y educación — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Escuela y educación — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Trabajo y profesión — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Trabajo y profesión — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comida y alimentación — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comida y alimentación — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciudad y servicios — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciudad y servicios — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Salud y bienestar — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Salud y bienestar — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Compras y consumo — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Compras y consumo — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Viajes y turismo — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Viajes y turismo — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ocio, cultura y medios — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ocio, cultura y medios — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Tecnología y vida digital — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Tecnología y vida digital — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Amistad y vida social — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Amistad y vida social — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Naturaleza y medio ambiente — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Naturaleza y medio ambiente — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Transporte y movilidad — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Transporte y movilidad — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Dinero y finanzas personales — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Dinero y finanzas personales — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Administración y trámites — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Administración y trámites — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Comunicación y lengua — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Comunicación y lengua — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Emociones y personalidad — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Emociones y personalidad — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Deporte y actividad física — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Deporte y actividad física — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Actualidad y sociedad — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Actualidad y sociedad — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Ciencia y conocimiento — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Ciencia y conocimiento — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Arte y creatividad — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Arte y creatividad — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        },
+        {
+          "unit": "Problemas, decisiones y negociación — debate experto",
+          "turns": [
+            {
+              "speaker": "Sistema",
+              "text": "Estamos en una situación relacionada con «Problemas, decisiones y negociación — debate experto». Explica qué necesitas."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Entiendo. Necesito que aclares un detalle antes de poder ayudarte."
+            },
+            {
+              "speaker": "Sistema",
+              "text": "Ha surgido una dificultad inesperada. Propón una alternativa y confirma el acuerdo final."
+            }
+          ]
+        }
+      ]
+    },
+    "English": {
+      "A1": [
+        {
+          "unit": "Identity and personal life — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Identity and personal life — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Family and relationships — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Family and relationships — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Home and domestic life — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Home and domestic life — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "School and education — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “School and education — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Work and professional life — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Work and professional life — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Food and eating — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Food and eating — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "City and services — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “City and services — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Health and wellbeing — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Health and wellbeing — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Shopping and consumption — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Shopping and consumption — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Travel and tourism — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Travel and tourism — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Leisure, culture and media — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Leisure, culture and media — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Technology and digital life — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Technology and digital life — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Friendship and social life — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Friendship and social life — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Nature and the environment — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Nature and the environment — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Transport and mobility — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Transport and mobility — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Money and personal finance — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Money and personal finance — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Administration and practical matters — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Administration and practical matters — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Communication and language — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Communication and language — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Emotions and personality — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Emotions and personality — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Sport and physical activity — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Sport and physical activity — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Current affairs and society — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Current affairs and society — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Science and knowledge — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Science and knowledge — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Art and creativity — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Art and creativity — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Problems, decisions and negotiation — foundations",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Problems, decisions and negotiation — foundations”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        }
+      ],
+      "A2": [
+        {
+          "unit": "Identity and personal life — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Identity and personal life — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Family and relationships — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Family and relationships — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Home and domestic life — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Home and domestic life — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "School and education — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “School and education — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Work and professional life — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Work and professional life — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Food and eating — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Food and eating — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "City and services — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “City and services — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Health and wellbeing — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Health and wellbeing — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Shopping and consumption — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Shopping and consumption — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Travel and tourism — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Travel and tourism — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Leisure, culture and media — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Leisure, culture and media — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Technology and digital life — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Technology and digital life — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Friendship and social life — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Friendship and social life — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Nature and the environment — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Nature and the environment — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Transport and mobility — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Transport and mobility — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Money and personal finance — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Money and personal finance — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Administration and practical matters — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Administration and practical matters — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Communication and language — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Communication and language — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Emotions and personality — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Emotions and personality — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Sport and physical activity — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Sport and physical activity — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Current affairs and society — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Current affairs and society — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Science and knowledge — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Science and knowledge — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Art and creativity — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Art and creativity — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Problems, decisions and negotiation — everyday life",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Problems, decisions and negotiation — everyday life”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        }
+      ],
+      "B1": [
+        {
+          "unit": "Identity and personal life — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Identity and personal life — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Family and relationships — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Family and relationships — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Home and domestic life — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Home and domestic life — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "School and education — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “School and education — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Work and professional life — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Work and professional life — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Food and eating — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Food and eating — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "City and services — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “City and services — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Health and wellbeing — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Health and wellbeing — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Shopping and consumption — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Shopping and consumption — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Travel and tourism — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Travel and tourism — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Leisure, culture and media — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Leisure, culture and media — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Technology and digital life — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Technology and digital life — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Friendship and social life — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Friendship and social life — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Nature and the environment — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Nature and the environment — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Transport and mobility — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Transport and mobility — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Money and personal finance — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Money and personal finance — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Administration and practical matters — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Administration and practical matters — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Communication and language — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Communication and language — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Emotions and personality — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Emotions and personality — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Sport and physical activity — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Sport and physical activity — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Current affairs and society — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Current affairs and society — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Science and knowledge — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Science and knowledge — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Art and creativity — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Art and creativity — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Problems, decisions and negotiation — experiences",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Problems, decisions and negotiation — experiences”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        }
+      ],
+      "B2": [
+        {
+          "unit": "Identity and personal life — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Identity and personal life — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Family and relationships — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Family and relationships — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Home and domestic life — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Home and domestic life — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "School and education — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “School and education — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Work and professional life — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Work and professional life — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Food and eating — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Food and eating — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "City and services — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “City and services — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Health and wellbeing — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Health and wellbeing — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Shopping and consumption — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Shopping and consumption — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Travel and tourism — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Travel and tourism — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Leisure, culture and media — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Leisure, culture and media — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Technology and digital life — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Technology and digital life — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Friendship and social life — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Friendship and social life — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Nature and the environment — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Nature and the environment — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Transport and mobility — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Transport and mobility — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Money and personal finance — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Money and personal finance — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Administration and practical matters — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Administration and practical matters — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Communication and language — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Communication and language — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Emotions and personality — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Emotions and personality — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Sport and physical activity — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Sport and physical activity — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Current affairs and society — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Current affairs and society — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Science and knowledge — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Science and knowledge — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Art and creativity — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Art and creativity — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Problems, decisions and negotiation — society and viewpoints",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Problems, decisions and negotiation — society and viewpoints”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        }
+      ],
+      "C1": [
+        {
+          "unit": "Identity and personal life — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Identity and personal life — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Family and relationships — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Family and relationships — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Home and domestic life — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Home and domestic life — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "School and education — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “School and education — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Work and professional life — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Work and professional life — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Food and eating — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Food and eating — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "City and services — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “City and services — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Health and wellbeing — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Health and wellbeing — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Shopping and consumption — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Shopping and consumption — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Travel and tourism — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Travel and tourism — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Leisure, culture and media — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Leisure, culture and media — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Technology and digital life — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Technology and digital life — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Friendship and social life — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Friendship and social life — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Nature and the environment — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Nature and the environment — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Transport and mobility — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Transport and mobility — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Money and personal finance — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Money and personal finance — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Administration and practical matters — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Administration and practical matters — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Communication and language — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Communication and language — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Emotions and personality — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Emotions and personality — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Sport and physical activity — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Sport and physical activity — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Current affairs and society — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Current affairs and society — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Science and knowledge — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Science and knowledge — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Art and creativity — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Art and creativity — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Problems, decisions and negotiation — analysis",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Problems, decisions and negotiation — analysis”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        }
+      ],
+      "C2": [
+        {
+          "unit": "Identity and personal life — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Identity and personal life — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Family and relationships — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Family and relationships — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Home and domestic life — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Home and domestic life — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "School and education — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “School and education — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Work and professional life — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Work and professional life — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Food and eating — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Food and eating — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "City and services — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “City and services — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Health and wellbeing — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Health and wellbeing — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Shopping and consumption — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Shopping and consumption — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Travel and tourism — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Travel and tourism — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Leisure, culture and media — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Leisure, culture and media — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Technology and digital life — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Technology and digital life — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Friendship and social life — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Friendship and social life — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Nature and the environment — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Nature and the environment — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Transport and mobility — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Transport and mobility — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Money and personal finance — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Money and personal finance — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Administration and practical matters — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Administration and practical matters — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Communication and language — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Communication and language — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Emotions and personality — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Emotions and personality — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Sport and physical activity — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Sport and physical activity — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Current affairs and society — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Current affairs and society — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Science and knowledge — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Science and knowledge — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Art and creativity — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Art and creativity — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        },
+        {
+          "unit": "Problems, decisions and negotiation — expert debate",
+          "turns": [
+            {
+              "speaker": "System",
+              "text": "We are in a situation related to “Problems, decisions and negotiation — expert debate”. Explain what you need."
+            },
+            {
+              "speaker": "System",
+              "text": "I understand. I need you to clarify one detail before I can help."
+            },
+            {
+              "speaker": "System",
+              "text": "An unexpected difficulty has come up. Suggest an alternative and confirm the final agreement."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

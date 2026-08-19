@@ -1,0 +1,102 @@
+{
+  "Español": {
+    "A1": [
+      "vocales /a e i o u/",
+      "r vs rr",
+      "j /x/",
+      "ñ /ɲ/",
+      "acento de palabra",
+      "entonación de preguntas"
+    ],
+    "A2": [
+      "b/v como /b~β/",
+      "d intervocálica",
+      "ll/y",
+      "c/z vs s",
+      "enlace entre palabras",
+      "ritmo silábico"
+    ],
+    "B1": [
+      "grupos consonánticos",
+      "reducción natural de sonidos",
+      "acentuación contrastiva",
+      "entonación de cortesía",
+      "pausas y grupos fónicos",
+      "fluidez"
+    ],
+    "B2": [
+      "énfasis discursivo",
+      "entonación de desacuerdo",
+      "ritmo en narración",
+      "pronunciación de cultismos",
+      "marcadores discursivos",
+      "habla espontánea"
+    ],
+    "C1": [
+      "prosodia profesional",
+      "entonación académica",
+      "matices pragmáticos",
+      "ritmo de presentaciones",
+      "control de pausas",
+      "claridad en discurso largo"
+    ],
+    "C2": [
+      "variación estilística",
+      "ironía y entonación",
+      "doble interpretación pragmática",
+      "control retórico",
+      "adaptación al interlocutor",
+      "naturalidad avanzada"
+    ]
+  },
+  "English": {
+    "A1": [
+      "short vs long vowels",
+      "/θ/ vs /ð/",
+      "/h/",
+      "word stress",
+      "final consonants",
+      "basic question intonation"
+    ],
+    "A2": [
+      "/ɪ/ vs /iː/",
+      "/æ/ vs /ʌ/",
+      "schwa /ə/",
+      "-ed endings",
+      "-s endings",
+      "sentence stress"
+    ],
+    "B1": [
+      "weak forms",
+      "linking",
+      "connected speech",
+      "contrastive stress",
+      "intonation for politeness",
+      "rhythm"
+    ],
+    "B2": [
+      "assimilation",
+      "elision",
+      "discourse stress",
+      "intonation in disagreement",
+      "chunking",
+      "fluency"
+    ],
+    "C1": [
+      "professional prosody",
+      "academic intonation",
+      "rhetorical stress",
+      "presentation rhythm",
+      "controlled pausing",
+      "clarity in extended speech"
+    ],
+    "C2": [
+      "stylistic variation",
+      "irony and intonation",
+      "pragmatic nuance",
+      "rhetorical delivery",
+      "audience adaptation",
+      "near-native control"
+    ]
+  }
+}

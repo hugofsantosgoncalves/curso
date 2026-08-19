@@ -1,0 +1,126 @@
+{
+  "Español": {
+    "A1": [
+      "ser/estar",
+      "hay/tener",
+      "presente",
+      "artículos y género",
+      "muy/mucho",
+      "gustar",
+      "ir a + infinitivo",
+      "interrogativos"
+    ],
+    "A2": [
+      "pretérito perfecto",
+      "indefinido básico",
+      "imperfecto básico",
+      "por/para",
+      "comparativos",
+      "pronombres OD/OI",
+      "perífrasis frecuentes",
+      "imperativo tú/usted"
+    ],
+    "B1": [
+      "contraste de pasados",
+      "subjuntivo presente",
+      "condicional",
+      "relativos",
+      "se impersonal",
+      "estilo indirecto",
+      "conectores narrativos",
+      "preposiciones complejas"
+    ],
+    "B2": [
+      "subjuntivo avanzado",
+      "condicionales irreales",
+      "pasiva y pasiva refleja",
+      "perífrasis aspectuales",
+      "marcadores discursivos",
+      "concesivas",
+      "causales y consecutivas",
+      "estilo formal"
+    ],
+    "C1": [
+      "subordinación compleja",
+      "modalidad epistémica",
+      "cohesión avanzada",
+      "nominalización controlada",
+      "estructuras impersonales",
+      "variación de registro",
+      "colocaciones",
+      "reformulación"
+    ],
+    "C2": [
+      "matiz modal",
+      "pragmática gramatical",
+      "variación estilística",
+      "ambigüedad controlada",
+      "estructuras retóricas",
+      "densidad sintáctica",
+      "corrección editorial",
+      "naturalidad"
+    ]
+  },
+  "English": {
+    "A1": [
+      "be/have got",
+      "present simple",
+      "there is/are",
+      "articles",
+      "some/any",
+      "can",
+      "going to",
+      "question forms"
+    ],
+    "A2": [
+      "past simple",
+      "present perfect basic",
+      "comparatives",
+      "countable/uncountable",
+      "modals",
+      "present continuous",
+      "first conditional",
+      "object pronouns"
+    ],
+    "B1": [
+      "present perfect vs past simple",
+      "past continuous",
+      "used to",
+      "second conditional",
+      "relative clauses",
+      "passive basic",
+      "reported speech",
+      "modals of deduction"
+    ],
+    "B2": [
+      "third/mixed conditionals",
+      "passive advanced",
+      "reported speech advanced",
+      "wish/if only",
+      "modal perfects",
+      "discourse markers",
+      "participle clauses",
+      "formal structures"
+    ],
+    "C1": [
+      "hedging",
+      "inversion",
+      "cleft sentences",
+      "advanced modality",
+      "complex noun phrases",
+      "cohesion",
+      "register variation",
+      "academic grammar"
+    ],
+    "C2": [
+      "rhetorical grammar",
+      "stylistic inversion",
+      "ellipsis",
+      "pragmatic grammar",
+      "advanced clause architecture",
+      "precision with aspect",
+      "editorial control",
+      "natural idiomatic syntax"
+    ]
+  }
+}

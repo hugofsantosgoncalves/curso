@@ -1,0 +1,44 @@
+{
+  "Español": {
+    "variety": "Español de España",
+    "pronunciation": "distinción /s/–/θ/ como modelo de referencia; yeísmo estándar; seseo reconocido como variante legítima",
+    "grammar": [
+      "uso de vosotros/vosotras en plural informal",
+      "pretérito perfecto frecuente con marcos temporales vinculados al presente",
+      "leísmo de persona masculina reconocido cuando es normativo",
+      "registro peninsular actual y natural"
+    ],
+    "lexis": [
+      "ordenador",
+      "móvil",
+      "coche",
+      "piso",
+      "zumo",
+      "billete",
+      "camarero",
+      "conducir"
+    ],
+    "culture_note": "El curso adopta el español culto y actual de España, señalando variantes hispanoamericanas cuando son relevantes."
+  },
+  "English": {
+    "variety": "British English",
+    "pronunciation": "modelo británico estándar contemporáneo; no rótico como referencia; variantes regionales reconocidas",
+    "grammar": [
+      "present perfect británico en usos donde AmE admite past simple",
+      "have got para posesión en registros cotidianos",
+      "collective nouns con variación singular/plural según significado",
+      "preposiciones y usos británicos: at the weekend, in hospital"
+    ],
+    "lexis": [
+      "flat",
+      "lift",
+      "lorry",
+      "holiday",
+      "queue",
+      "chemist's",
+      "mobile phone",
+      "trainers"
+    ],
+    "culture_note": "The course uses contemporary British English while flagging major American English differences when useful."
+  }
+}

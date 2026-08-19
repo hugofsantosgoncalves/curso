@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="96" fill="#0b1220"/>
+<rect x="64" y="64" width="384" height="384" rx="72" fill="#17233a" stroke="#9fc4ff" stroke-width="12"/>
+<text x="256" y="245" text-anchor="middle" font-family="Arial" font-size="116" font-weight="700" fill="#fff">LL</text>
+<text x="256" y="340" text-anchor="middle" font-family="Arial" font-size="50" font-weight="700" fill="#9fc4ff">PRO</text>
+</svg>

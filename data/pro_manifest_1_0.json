@@ -1,0 +1,27 @@
+{
+  "product": "Language Learning PRO",
+  "version": "1.0.0",
+  "edition": "PRO Final",
+  "languages": [
+    "Español de España",
+    "British English"
+  ],
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "flow": [
+    "Aprender",
+    "Praticar",
+    "Compreender",
+    "Interagir",
+    "Produzir",
+    "Rever",
+    "Avaliar"
+  ],
+  "principle": "O curso ensina antes de avaliar."
+}

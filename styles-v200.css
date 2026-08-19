@@ -1,0 +1,48 @@
+
+:root{
+ --bg:#0b1220;--panel:#131d31;--panel2:#18243a;--line:#2a3b5b;
+ --text:#f7f9fc;--muted:#aebbd2;--accent:#8bb8ff;--good:#70d69a;
+ --bad:#ff8d8d;--warn:#ffd36f;--shadow:0 12px 35px rgba(0,0,0,.25);
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+button,input,textarea,select{font:inherit}
+button{border:0;border-radius:16px;padding:15px 17px;background:var(--panel2);color:var(--text);font-weight:800;cursor:pointer}
+button:disabled{opacity:.45}
+button.primary{background:#f8fafc;color:#0b1220}
+button.good{background:#163a2a;color:#eafff2;border:1px solid #2e7d55}
+button.bad{background:#442226;color:#fff0f0;border:1px solid #8e454d}
+.app{max-width:760px;margin:auto;padding:14px 14px 108px}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;background:rgba(11,18,32,.96);backdrop-filter:blur(10px);padding:8px 0}
+.top h1{font-size:20px;margin:0;flex:1}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:18px;margin:12px 0;box-shadow:var(--shadow)}
+.hero{padding:26px 20px}.hero h2{font-size:30px;margin:5px 0 10px}
+.muted{color:var(--muted)}.badge{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{font-size:28px;font-weight:900}.tiny{font-size:13px;color:var(--muted)}
+.path{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.path-node{display:flex;gap:12px;align-items:center}
+.path-dot{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--panel2);border:2px solid var(--line);font-weight:900;flex:0 0 auto}
+.path-dot.done{background:#173b2b;border-color:#2f8759}.path-dot.current{background:#1b3154;border-color:#8bb8ff}.path-dot.locked{opacity:.4}
+.path-body{flex:1}.path-body b{display:block;font-size:17px}.path-body small{color:var(--muted)}
+.progress{height:10px;background:#0d1626;border-radius:999px;overflow:hidden}.progress>div{height:100%;background:var(--accent)}
+.lesson-wrap{max-width:650px;margin:0 auto}.lesson-head{display:flex;align-items:center;gap:10px}.lesson-head .progress{flex:1}
+.qcard{min-height:390px;display:flex;flex-direction:column;justify-content:center}
+.qprompt{font-size:25px;font-weight:900;line-height:1.3;margin:12px 0 18px}
+.choice{width:100%;text-align:left;margin:7px 0;padding:16px 18px;font-size:18px;border:1px solid var(--line)}
+.choice.selected{outline:3px solid var(--accent)}
+.choice.correct{background:#153828;border-color:#3b9a68}.choice.wrong{background:#402125;border-color:#a04d55}
+textarea,input[type=text]{width:100%;background:#0f1829;color:var(--text);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:18px}
+textarea{min-height:120px}
+.wordbank{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chip{padding:12px 14px;border:1px solid var(--line)}
+.answerline{min-height:58px;padding:10px;border:2px dashed var(--line);border-radius:14px;display:flex;flex-wrap:wrap;gap:7px}
+.feedback{margin-top:14px;padding:14px;border-radius:14px;background:#0e1728;font-weight:800}
+.feedback.ok{color:var(--good)}.feedback.no{color:var(--bad)}
+.actionbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.actionbar .wide{grid-column:1/-1}
+.bottom{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(11,18,32,.98);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.bottom button{padding:10px 5px;font-size:12px}
+.xpbar{display:flex;gap:8px;align-items:center}.heart{color:#ff8d8d}.xp{color:#ffd36f}.streak{color:#ffb870}
+audio{width:100%;margin-top:10px}
+@media(max-width:640px){
+ .app{padding-left:10px;padding-right:10px}.hero h2{font-size:26px}.qprompt{font-size:22px}.qcard{min-height:320px}.choice{font-size:17px}.grid2{grid-template-columns:1fr}
+}
